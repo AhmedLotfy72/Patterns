@@ -1,0 +1,15 @@
+# Compiled output
+*.exe
+*.o
+*.obj
+*.out
+bin/
+obj/
+
+# Code::Blocks generated files
+*.depend
+*.layout
+
+# IDE and editor settings
+.vscode/
+.idea/
